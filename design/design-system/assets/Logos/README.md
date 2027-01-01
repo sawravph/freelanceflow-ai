@@ -1,0 +1,1 @@
+Full lockups (`logo-*`) and the mark alone (`mark-*`), traced as vectors from the brand guidelines. `cobalt` for white or cloud, `white` for deep-navy or cobalt, `ink` for one-color use. The white versions are invisible on a light ground.

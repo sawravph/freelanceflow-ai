@@ -1,0 +1,280 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-24T14:36:33Z"
+ },
+ "title": "FreelanceFlow AI",
+ "namespace": "FreelanceFlowAI",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Icons",
+  "Covers",
+  "Graphics"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "logo-cobalt.svg",
+    "logo-white.svg",
+    "logo-ink.svg",
+    "mark-cobalt.svg",
+    "mark-white.svg",
+    "mark-ink.svg"
+   ],
+   "files": {
+    "logo-cobalt.svg": {
+     "name": "logo-cobalt.svg",
+     "blob": "04707fa4c75fc2047f5d1a65df5b8f3d",
+     "size": 8860,
+     "type": "image/svg+xml"
+    },
+    "logo-white.svg": {
+     "name": "logo-white.svg",
+     "blob": "8751862c6562cd4ec1a2162c482cd6d7",
+     "size": 8860,
+     "type": "image/svg+xml"
+    },
+    "logo-ink.svg": {
+     "name": "logo-ink.svg",
+     "blob": "7072ea4bb927045de76db51b4249cd18",
+     "size": 8860,
+     "type": "image/svg+xml"
+    },
+    "mark-cobalt.svg": {
+     "name": "mark-cobalt.svg",
+     "blob": "3ab345f10154c1a7f55110bcd9133db2",
+     "size": 406,
+     "type": "image/svg+xml"
+    },
+    "mark-white.svg": {
+     "name": "mark-white.svg",
+     "blob": "16f5a3b078094dbc63aa0957cc8b781c",
+     "size": 406,
+     "type": "image/svg+xml"
+    },
+    "mark-ink.svg": {
+     "name": "mark-ink.svg",
+     "blob": "aaecb0589daf4c8b504d63c06e092ce5",
+     "size": 406,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Icons": {
+   "name": "Icons",
+   "tile": "xs",
+   "order": [
+    "home.svg",
+    "projects.svg",
+    "my-tasks.svg",
+    "clients.svg",
+    "calendar.svg",
+    "finance.svg",
+    "analytics.svg",
+    "copilot.svg",
+    "settings.svg",
+    "more.svg",
+    "search.svg",
+    "check.svg",
+    "down.svg",
+    "flag.svg",
+    "send.svg",
+    "help.svg"
+   ],
+   "files": {
+    "home.svg": {
+     "name": "home.svg",
+     "blob": "31e606f89f9d9cd451e0d1fa0cbd505b",
+     "size": 279,
+     "type": "image/svg+xml"
+    },
+    "projects.svg": {
+     "name": "projects.svg",
+     "blob": "045e30b1752df259fc1d7c60a71d3da8",
+     "size": 272,
+     "type": "image/svg+xml"
+    },
+    "my-tasks.svg": {
+     "name": "my-tasks.svg",
+     "blob": "165a3637cc36d9ff06d5c8eb1cb1d88d",
+     "size": 312,
+     "type": "image/svg+xml"
+    },
+    "clients.svg": {
+     "name": "clients.svg",
+     "blob": "8b6f3a7a1d3eb09a4f45e9efd2176cce",
+     "size": 392,
+     "type": "image/svg+xml"
+    },
+    "calendar.svg": {
+     "name": "calendar.svg",
+     "blob": "a07b2b5be029ad4510408b64b7a0cea7",
+     "size": 316,
+     "type": "image/svg+xml"
+    },
+    "finance.svg": {
+     "name": "finance.svg",
+     "blob": "8d3e5fe8f600320828df52ff6de18ff6",
+     "size": 372,
+     "type": "image/svg+xml"
+    },
+    "analytics.svg": {
+     "name": "analytics.svg",
+     "blob": "623c0cb6c91321183df66dbdf27ba8c6",
+     "size": 228,
+     "type": "image/svg+xml"
+    },
+    "copilot.svg": {
+     "name": "copilot.svg",
+     "blob": "3d7157a97051ca1c96c69abaa837497b",
+     "size": 288,
+     "type": "image/svg+xml"
+    },
+    "help.svg": {
+     "name": "help.svg",
+     "blob": "58465b272d8aed7c3d34fe728ba57f61",
+     "size": 2441,
+     "type": "image/svg+xml"
+    },
+    "settings.svg": {
+     "name": "settings.svg",
+     "blob": "5e7c8a8a2fb44966c0a8a09893ec27d9",
+     "size": 685,
+     "type": "image/svg+xml"
+    },
+    "more.svg": {
+     "name": "more.svg",
+     "blob": "b435f28066fbf4bd51337ec66557dd3d",
+     "size": 357,
+     "type": "image/svg+xml"
+    },
+    "search.svg": {
+     "name": "search.svg",
+     "blob": "af07a4a7ace682b658d45700a981ebef",
+     "size": 263,
+     "type": "image/svg+xml"
+    },
+    "check.svg": {
+     "name": "check.svg",
+     "blob": "39583ee88e87edd0feee1b62b820f413",
+     "size": 232,
+     "type": "image/svg+xml"
+    },
+    "down.svg": {
+     "name": "down.svg",
+     "blob": "dd68376040026c5515caf06fd0061a23",
+     "size": 214,
+     "type": "image/svg+xml"
+    },
+    "flag.svg": {
+     "name": "flag.svg",
+     "blob": "94691ca9ea2c747a2891b6a784ee0534",
+     "size": 229,
+     "type": "image/svg+xml"
+    },
+    "send.svg": {
+     "name": "send.svg",
+     "blob": "c61a9e6c718794f99b3ce1d82b6d8d85",
+     "size": 240,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Graphics": {
+   "name": "Graphics",
+   "tile": "l",
+   "order": [
+    "flow-lines.svg"
+   ],
+   "files": {
+    "flow-lines.svg": {
+     "name": "flow-lines.svg",
+     "blob": "02ab0a27d059fe6aae56c8c5f7673228",
+     "size": 116600,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Covers": {
+   "name": "Covers",
+   "tile": "l",
+   "order": [
+    "website.webp",
+    "bakery.webp",
+    "illustration.webp",
+    "events.webp",
+    "health-app.webp",
+    "booking-app.webp",
+    "cafe.webp",
+    "studio.webp"
+   ],
+   "files": {
+    "website.webp": {
+     "name": "website.webp",
+     "blob": "acaba98bcbffc8fce199217c6a0a25d5",
+     "size": 74670,
+     "type": "image/webp"
+    },
+    "bakery.webp": {
+     "name": "bakery.webp",
+     "blob": "4defaae505f97ddf3c6780597ae06454",
+     "size": 81166,
+     "type": "image/webp"
+    },
+    "illustration.webp": {
+     "name": "illustration.webp",
+     "blob": "aa989580ce65b91e714397edbf8647ec",
+     "size": 69710,
+     "type": "image/webp"
+    },
+    "events.webp": {
+     "name": "events.webp",
+     "blob": "6ceb2ff0c4c23f6a0803ebceef9abe79",
+     "size": 80458,
+     "type": "image/webp"
+    },
+    "health-app.webp": {
+     "name": "health-app.webp",
+     "blob": "7af45d1a8131b82d949185053a81e79c",
+     "size": 85002,
+     "type": "image/webp"
+    },
+    "booking-app.webp": {
+     "name": "booking-app.webp",
+     "blob": "b66672c295a6f2dc6931ed9f52e3ea64",
+     "size": 83776,
+     "type": "image/webp"
+    },
+    "cafe.webp": {
+     "name": "cafe.webp",
+     "blob": "73b7284640971fa0a4bb32828e809a6d",
+     "size": 77754,
+     "type": "image/webp"
+    },
+    "studio.webp": {
+     "name": "studio.webp",
+     "blob": "0b720aa3684b8bd40773018d2dc41e3e",
+     "size": 75350,
+     "type": "image/webp"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Sawrav",
+  "at": "2026-12-30T14:36:50Z",
+  "via": "Claude",
+  "note": "Project card: status beside the name, labelled Tasks, Budget and Due"
+ }
+}
